@@ -37,4 +37,4 @@ Ex:
 `fnptr s32 F_adder(s32, s32); // new type is "F_adder" which is a function which takes parameters two parameters of s32 and returns s32.`
 
 11. Use types directly for variables: S_Car honda;
-12 use "T_" to escape types out of scope or that come from standard C.
+12. Use "T_" to escape types out of scope or that come from standard C.
