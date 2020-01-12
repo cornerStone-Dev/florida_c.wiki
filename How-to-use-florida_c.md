@@ -1,6 +1,6 @@
 # Usage
 
-After you have build the project you will have fltc in the bin directory. When making a program with florida_c start by making a directory.
+After you have build the project you will have fltc in the bin directory. When making a program with florida_c start by making a project directory.
 1. create fl_src directory within your directory
 2. create c_src directory within your directory
 3. create your source code with .fl extension within the fl_src directory
