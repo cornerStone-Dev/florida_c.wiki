@@ -19,13 +19,13 @@ Ex:
 
 `struct S_Car {
 	u32 trunk;
-};
-union U_64bytes {
+};`
+`union U_64bytes {
 	u64 integer;
 	u8  array[8];
 
-};
-enum E_vals {
+};`
+`enum E_vals {
 	zero_val
-};
-fnptr s32 F_adder(s32, s32); // new type is "F_adder" which is a function which takes parameters two parameters of s32 and returns s32.`
+};`
+`fnptr s32 F_adder(s32, s32); // new type is "F_adder" which is a function which takes parameters two parameters of s32 and returns s32.`
