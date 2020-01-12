@@ -1,6 +1,9 @@
 # Syntax of florida_c
 
-Throughout this description I will contrast with the C programming language. This is a dialect of C.
+Throughout this description I will contrast with the C programming language. This is a dialect of C. It has compatibility with most features through C17.
+
+
+
 // is a comment
 /* this is a comment, no nesting */
 
