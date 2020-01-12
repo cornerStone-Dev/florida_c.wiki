@@ -5,6 +5,7 @@ Throughout this description I will contrast with the C programming language. Thi
 
 
 // is a comment
+
 /* this is a comment, no nesting */
 
 1. The star character as it relates to pointers has been replaced with $.
