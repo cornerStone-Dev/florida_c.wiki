@@ -10,4 +10,4 @@ After you have build the project you will have fltc in the bin directory. When m
 
 ## Notes
 
-* Recommend using gcc options -Wno-pointer-sign and -Wno-main. you will get spurious warnings from the compiler about pointer sign not being correct for string functions like strlen. These are because the compiler thinks char != unsigned char AND char != signed char. Same goes for main.
+* Recommend using gcc options -Wno-pointer-sign and -Wno-main. You will get spurious warnings from the compiler about pointer sign not being correct for string functions like strlen. These are because the compiler thinks char != unsigned char AND char != signed char. Same goes for main().
