@@ -16,14 +16,14 @@ Throughout this description I will contrast with the C programming language. Thi
 9. New basic types, u8 s8 ... u64 s64 and f32 f64. These types cannot be "typedef" into another name. The amount of confusion over retyped basic types is avoided. If you "must" do this then make a single member struck. It will be equally efficient.
 10. struct, union, enum, and function pointers have new syntax. They require "S_", "U_", "E_", and "F_" prefixes on their type names respectively. This removes all lexical ambiguity in the C language over identifiers vs types.
 Ex:
-struct S_Car {
+* struct S_Car {
 	u32 trunk;
 };
-union U_64bytes {
+* union U_64bytes {
 	u64 integer;
 	u8  array[8];
 };
-enum E_vals {
+* enum E_vals {
 	zero_val
 };
-fnptr s32 F_adder(s32, s32); // new type is "F_adder" which is a function which takes parameters two parameters of s32 and returns s32.
+* fnptr s32 F_adder(s32, s32); // new type is "F_adder" which is a function which takes parameters two parameters of s32 and returns s32.
